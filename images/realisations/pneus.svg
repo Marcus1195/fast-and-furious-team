@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Montage pneus">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#123080"/>
+      <stop offset="100%" style="stop-color:#0c2460"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="270" r="110" fill="#1a2744" stroke="#f0c830" stroke-width="6"/>
+  <circle cx="400" cy="270" r="50" fill="#0c2460" stroke="#20d4f0" stroke-width="4"/>
+  <line x1="400" y1="160" x2="400" y2="380" stroke="#20d4f0" stroke-width="3" opacity="0.5"/>
+  <line x1="290" y1="270" x2="510" y2="270" stroke="#20d4f0" stroke-width="3" opacity="0.5"/>
+  <text x="400" y="480" text-anchor="middle" fill="#f0c830" font-family="sans-serif" font-size="28" font-weight="bold">Pneumatiques</text>
+  <text x="400" y="520" text-anchor="middle" fill="#20d4f0" font-family="sans-serif" font-size="18">Montage &amp; parallélisme</text>
+</svg>

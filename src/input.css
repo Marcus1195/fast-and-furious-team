@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply font-body text-cream/90 bg-black antialiased;
+  }
+
+  ::selection {
+    @apply bg-azure/30 text-gold-light;
+  }
+}
+
+@layer components {
+  .section-heading {
+    @apply font-display text-3xl md:text-4xl lg:text-5xl font-bold text-gold uppercase tracking-wider;
+  }
+
+  .section-subheading {
+    @apply text-azure font-display text-lg md:text-xl uppercase tracking-[0.25em];
+  }
+
+  .text-gradient-brand {
+    @apply bg-text-gradient bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-btn-gold text-black font-display font-bold text-lg uppercase tracking-wider rounded-lg transition-all duration-300 shadow-glow-gold hover:shadow-[0_0_32px_rgba(240,200,48,0.55)] hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-azure focus:ring-offset-2 focus:ring-offset-black;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-gold/40 text-gold hover:border-azure hover:bg-azure/10 hover:text-azure-light font-display font-semibold text-lg uppercase tracking-wider rounded-lg transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-azure/50;
+  }
+
+  .btn-phone {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 bg-azure/10 border border-azure/40 text-azure-light hover:bg-azure hover:text-black font-display font-bold rounded-lg transition-all duration-300 hover:shadow-glow;
+  }
+
+  .card {
+    @apply bg-navy/40 backdrop-blur-sm border border-azure/10 rounded-xl p-6 transition-all duration-300 hover:border-azure/30 hover:shadow-[0_8px_40px_rgba(32,212,240,0.12)];
+  }
+
+  .form-input {
+    @apply w-full px-4 py-3 bg-black/60 border border-azure/15 rounded-lg text-cream placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-gold/60 focus:border-gold/40 transition-all;
+  }
+
+  .form-label {
+    @apply block text-sm font-medium text-gold/80 mb-1.5;
+  }
+
+  .nav-link {
+    @apply font-display text-base uppercase tracking-wider text-cream/70 hover:text-gold transition-colors duration-200;
+  }
+
+  .nav-link-active {
+    @apply text-gold;
+  }
+
+  .spray-divider {
+    @apply h-px w-28 bg-gradient-to-r from-transparent via-azure to-transparent opacity-70;
+  }
+
+  .cookie-banner {
+    @apply fixed bottom-0 inset-x-0 z-[60] p-4 md:p-6 transition-transform duration-300;
+  }
+
+  .cookie-banner--hidden {
+    @apply translate-y-full pointer-events-none;
+  }
+
+  .cookie-banner__inner {
+    @apply max-w-4xl mx-auto bg-navy border border-azure/25 rounded-xl shadow-glow p-5 md:p-6;
+  }
+
+  .cookie-toggle {
+    @apply relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full bg-black/60 border border-azure/30 transition-colors;
+  }
+
+  .cookie-toggle:has(input:checked) {
+    @apply bg-azure/30 border-azure;
+  }
+
+  .cookie-toggle input {
+    @apply sr-only;
+  }
+
+  .cookie-toggle span {
+    @apply absolute left-0.5 h-5 w-5 rounded-full bg-cream transition-transform;
+  }
+
+  .cookie-toggle input:checked + span {
+    @apply translate-x-5 bg-gold;
+  }
+
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[70] focus:px-4 focus:py-2 focus:bg-gold focus:text-black focus:rounded-lg focus:font-medium;
+  }
+
+  .hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .social-band {
+    @apply relative overflow-hidden py-16 md:py-20 bg-black border-y border-azure/15;
+  }
+
+  .social-btn {
+    @apply inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-display font-bold uppercase tracking-wider text-sm md:text-base transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-azure focus:ring-offset-2 focus:ring-offset-black;
+  }
+
+  .social-btn--instagram {
+    @apply bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:brightness-110 hover:scale-[1.02] shadow-[0_8px_32px_rgba(131,58,180,0.35)];
+  }
+
+  .social-btn--snapchat {
+    @apply bg-[#FFFC00] text-black hover:brightness-105 hover:scale-[1.02] shadow-[0_8px_32px_rgba(255,252,0,0.25)];
+  }
+
+  .social-btn-compact {
+    @apply inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-white/15 text-sm text-gray-300 hover:text-azure hover:border-azure/40 transition-colors;
+  }
+
+  .social-hero-card {
+    @apply rounded-xl border border-azure/25 bg-navy/60 backdrop-blur-sm p-4 max-w-md;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+#header.scrolled {
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.8), 0 1px 0 rgba(32, 212, 240, 0.15);
+}
+
+.mobile-menu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  background: rgba(0, 0, 0, 0.98);
+  border-top: 1px solid rgba(32, 212, 240, 0.15);
+}
+
+.mobile-menu.open {
+  max-height: 28rem;
+}

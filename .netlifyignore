@@ -1,0 +1,17 @@
+# Dépendances et outils de build (non nécessaires en production)
+node_modules/
+package.json
+package-lock.json
+tailwind.config.js
+src/
+
+# Fichiers sources / brouillons non utilisés sur le site
+images/collage-source.png
+images/realisations/*.svg
+images/realisations/README.md
+
+# Git et environnement local
+.git/
+.gitignore
+.env
+.env.*
