@@ -13,10 +13,9 @@
     if (!banner) return;
 
     const endInclusive = new Date('2026-08-01T23:59:59+02:00');
-    const now = new Date();
-
-    if (now > endInclusive) {
+    if (new Date() > endInclusive) {
       banner.remove();
+      document.body.classList.remove('closure-active');
       return;
     }
 
