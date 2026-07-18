@@ -6,6 +6,33 @@
 (function () {
   'use strict';
 
+
+  // Fermeture estivale : visible jusqu'au 01/08/2026 inclus (réouverture 03/08)
+  (function initClosureBanner() {
+    const banner = document.getElementById('closure-banner');
+    if (!banner) return;
+
+    const endInclusive = new Date('2026-08-01T23:59:59+02:00');
+    const now = new Date();
+
+    if (now > endInclusive) {
+      banner.remove();
+      return;
+    }
+
+    banner.hidden = false;
+    document.body.classList.add('closure-active');
+
+    const setHeight = () => {
+      document.documentElement.style.setProperty(
+        '--closure-banner-height',
+        `${banner.offsetHeight}px`
+      );
+    };
+    setHeight();
+    window.addEventListener('resize', setHeight, { passive: true });
+  })();
+
   if ('scrollRestoration' in history) {
     history.scrollRestoration = 'manual';
   }

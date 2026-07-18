@@ -133,7 +133,40 @@
   .social-hero-card {
     @apply rounded-xl border border-azure/25 bg-navy/60 backdrop-blur-sm p-4 max-w-md;
   }
+  .closure-banner {
+    @apply fixed top-0 inset-x-0 z-[45] border-b border-gold/40 bg-navy/95 backdrop-blur-md;
+  }
+
+  .closure-banner[hidden] {
+    @apply hidden;
+  }
+
+  .closure-banner__inner {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 md:py-3.5 text-center;
+  }
+
+  .closure-banner__label {
+    @apply font-display text-gold uppercase tracking-[0.2em] text-xs md:text-sm mb-1;
+  }
+
+  .closure-banner__text {
+    @apply text-cream/90 text-sm md:text-base leading-relaxed;
+  }
+
+  .closure-banner__text strong {
+    @apply text-gold font-semibold;
+  }
+
+  /* Décale header + contenu quand la bannière est active */
+  body.closure-active #header {
+    top: var(--closure-banner-height, 4.5rem);
+  }
+
+  body.closure-active {
+    padding-top: var(--closure-banner-height, 4.5rem);
+  }
 }
+
 
 @layer utilities {
   .text-balance {
